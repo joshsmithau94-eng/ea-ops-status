@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-11-30T02:51:19Z",
+  "generated_at": "2026-11-30T12:26:18Z",
   "prs": [
+    {
+      "number": 226,
+      "ci": "success",
+      "qa": "none",
+      "review_needed": false
+    },
     {
       "number": 222,
       "ci": "success",
@@ -62,6 +68,78 @@
   ],
   "events": [
     {
+      "t": "2026-11-30T12:17:20Z",
+      "bot_or_source": "ci",
+      "kind": "ci_failure",
+      "text": "Layer reconciliation (no AI) failed on main"
+    },
+    {
+      "t": "2026-11-30T12:16:52Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #227 merged"
+    },
+    {
+      "t": "2026-11-30T12:12:22Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #227 opened"
+    },
+    {
+      "t": "2026-11-30T11:54:42Z",
+      "bot_or_source": "ci",
+      "kind": "ci_success",
+      "text": "Drift Detection passed on main"
+    },
+    {
+      "t": "2026-11-30T11:24:23Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #226 opened"
+    },
+    {
+      "t": "2026-11-30T11:11:19Z",
+      "bot_or_source": "ci",
+      "kind": "ci_failure",
+      "text": "Layer reconciliation (no AI) failed on main"
+    },
+    {
+      "t": "2026-11-30T09:10:16Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #225 merged"
+    },
+    {
+      "t": "2026-11-30T09:07:42Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #225 opened"
+    },
+    {
+      "t": "2026-11-30T09:05:21Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #224 merged"
+    },
+    {
+      "t": "2026-11-30T09:05:17Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #223 merged"
+    },
+    {
+      "t": "2026-11-30T07:58:12Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #224 opened"
+    },
+    {
+      "t": "2026-11-30T07:57:54Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #223 opened"
+    },
+    {
       "t": "2026-11-30T01:55:46Z",
       "bot_or_source": "ci",
       "kind": "ci_failure",
@@ -72,18 +150,12 @@
       "bot_or_source": "ci",
       "kind": "ci_success",
       "text": "Supabase keepalive passed on main"
-    },
-    {
-      "t": "2026-11-23T10:55:45Z",
-      "bot_or_source": "ci",
-      "kind": "ci_success",
-      "text": "Drift Detection passed on main"
     }
   ],
   "summary": {
     "waiting": 1,
     "in_progress": 1,
-    "finished": 0
+    "finished": 4
   },
   "error_count": 0
 }
