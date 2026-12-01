@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:26:18Z",
+  "generated_at": "2026-12-01T02:50:15Z",
   "prs": [
     {
       "number": 226,
@@ -67,6 +67,42 @@
     }
   ],
   "events": [
+    {
+      "t": "2026-11-30T13:22:55Z",
+      "bot_or_source": "ci",
+      "kind": "ci_failure",
+      "text": "Layer reconciliation (no AI) failed on main"
+    },
+    {
+      "t": "2026-11-30T13:21:31Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #229 merged"
+    },
+    {
+      "t": "2026-11-30T13:08:47Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #229 opened"
+    },
+    {
+      "t": "2026-11-30T12:45:36Z",
+      "bot_or_source": "ci",
+      "kind": "ci_failure",
+      "text": "Layer reconciliation (no AI) failed on main"
+    },
+    {
+      "t": "2026-11-30T12:44:00Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #228 merged"
+    },
+    {
+      "t": "2026-11-30T12:26:59Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #228 opened"
+    },
     {
       "t": "2026-11-30T12:17:20Z",
       "bot_or_source": "ci",
@@ -155,7 +191,7 @@
   "summary": {
     "waiting": 1,
     "in_progress": 1,
-    "finished": 4
+    "finished": 6
   },
   "error_count": 0
 }
