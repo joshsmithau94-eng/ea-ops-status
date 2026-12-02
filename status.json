@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-12-01T19:58:33Z",
+  "generated_at": "2026-12-02T15:58:03Z",
   "prs": [
+    {
+      "number": 238,
+      "ci": "success",
+      "qa": "qa-nits",
+      "review_needed": false
+    },
     {
       "number": 226,
       "ci": "success",
@@ -67,6 +73,78 @@
     }
   ],
   "events": [
+    {
+      "t": "2026-12-02T13:05:03Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #238 opened"
+    },
+    {
+      "t": "2026-12-02T12:47:57Z",
+      "bot_or_source": "ci",
+      "kind": "ci_failure",
+      "text": "Layer reconciliation (no AI) failed on main"
+    },
+    {
+      "t": "2026-12-02T12:43:02Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #237 merged"
+    },
+    {
+      "t": "2026-12-02T12:00:11Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #237 opened"
+    },
+    {
+      "t": "2026-12-02T11:44:38Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #235 merged"
+    },
+    {
+      "t": "2026-12-02T11:13:39Z",
+      "bot_or_source": "ci",
+      "kind": "ci_failure",
+      "text": "Layer reconciliation (no AI) failed on main"
+    },
+    {
+      "t": "2026-12-02T11:09:40Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #236 merged"
+    },
+    {
+      "t": "2026-12-02T10:45:26Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #236 opened"
+    },
+    {
+      "t": "2026-12-02T04:59:18Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #235 opened"
+    },
+    {
+      "t": "2026-12-02T00:30:47Z",
+      "bot_or_source": "ci",
+      "kind": "ci_success",
+      "text": "GPG data refresh monitor passed on main"
+    },
+    {
+      "t": "2026-12-01T21:28:16Z",
+      "bot_or_source": "ci",
+      "kind": "ci_success",
+      "text": "Supabase keepalive passed on main"
+    },
+    {
+      "t": "2026-12-01T21:11:22Z",
+      "bot_or_source": "ci",
+      "kind": "ci_success",
+      "text": "Layer reconciliation (no AI) passed on main"
+    },
     {
       "t": "2026-12-01T12:36:03Z",
       "bot_or_source": "ci",
@@ -252,18 +330,12 @@
       "bot_or_source": "ci",
       "kind": "ci_failure",
       "text": "Knowledge weekly failed on main"
-    },
-    {
-      "t": "2026-11-25T13:09:05Z",
-      "bot_or_source": "ci",
-      "kind": "ci_success",
-      "text": "Supabase keepalive passed on main"
     }
   ],
   "summary": {
     "waiting": 1,
     "in_progress": 1,
-    "finished": 11
+    "finished": 14
   },
   "error_count": 0
 }
