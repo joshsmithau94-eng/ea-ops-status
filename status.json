@@ -1,12 +1,6 @@
 {
-  "generated_at": "2026-12-02T15:58:03Z",
+  "generated_at": "2026-12-03T17:49:40Z",
   "prs": [
-    {
-      "number": 238,
-      "ci": "success",
-      "qa": "qa-nits",
-      "review_needed": false
-    },
     {
       "number": 226,
       "ci": "success",
@@ -73,6 +67,54 @@
     }
   ],
   "events": [
+    {
+      "t": "2026-12-03T02:24:09Z",
+      "bot_or_source": "ci",
+      "kind": "ci_success",
+      "text": "Layer reconciliation (no AI) passed on main"
+    },
+    {
+      "t": "2026-12-02T22:40:30Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #240 merged"
+    },
+    {
+      "t": "2026-12-02T22:31:54Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #240 opened"
+    },
+    {
+      "t": "2026-12-02T22:21:07Z",
+      "bot_or_source": "ci",
+      "kind": "ci_success",
+      "text": "Layer reconciliation (no AI) passed on main"
+    },
+    {
+      "t": "2026-12-02T22:17:09Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #239 merged"
+    },
+    {
+      "t": "2026-12-02T21:43:32Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #239 opened"
+    },
+    {
+      "t": "2026-12-02T21:33:11Z",
+      "bot_or_source": "ci",
+      "kind": "ci_failure",
+      "text": "Layer reconciliation (no AI) failed on main"
+    },
+    {
+      "t": "2026-12-02T21:28:57Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #238 merged"
+    },
     {
       "t": "2026-12-02T13:05:03Z",
       "bot_or_source": "github",
@@ -335,7 +377,7 @@
   "summary": {
     "waiting": 1,
     "in_progress": 1,
-    "finished": 14
+    "finished": 17
   },
   "error_count": 0
 }
