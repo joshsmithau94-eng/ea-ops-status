@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T12:25:43Z",
+  "generated_at": "2026-12-08T23:40:29Z",
   "prs": [
     {
       "number": 226,
@@ -67,6 +67,12 @@
     }
   ],
   "events": [
+    {
+      "t": "2026-12-08T14:33:11Z",
+      "bot_or_source": "ci",
+      "kind": "ci_failure",
+      "text": "Layer reconciliation (no AI) failed on main"
+    },
     {
       "t": "2026-12-07T13:46:22Z",
       "bot_or_source": "ci",
@@ -216,36 +222,12 @@
       "bot_or_source": "ci",
       "kind": "ci_success",
       "text": "GPG data refresh monitor passed on main"
-    },
-    {
-      "t": "2026-12-01T21:28:16Z",
-      "bot_or_source": "ci",
-      "kind": "ci_success",
-      "text": "Supabase keepalive passed on main"
-    },
-    {
-      "t": "2026-12-01T21:11:22Z",
-      "bot_or_source": "ci",
-      "kind": "ci_success",
-      "text": "Layer reconciliation (no AI) passed on main"
-    },
-    {
-      "t": "2026-12-01T12:36:03Z",
-      "bot_or_source": "ci",
-      "kind": "ci_failure",
-      "text": "Layer reconciliation (no AI) failed on main"
-    },
-    {
-      "t": "2026-12-01T12:32:03Z",
-      "bot_or_source": "github",
-      "kind": "pr_merged",
-      "text": "PR #234 merged"
     }
   ],
   "summary": {
     "waiting": 1,
     "in_progress": 1,
-    "finished": 7
+    "finished": 6
   },
   "error_count": 0
 }
