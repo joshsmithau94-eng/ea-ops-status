@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:05:56Z",
+  "generated_at": "2026-12-08T01:51:26Z",
   "prs": [
     {
       "number": 226,
@@ -67,6 +67,18 @@
     }
   ],
   "events": [
+    {
+      "t": "2026-12-07T13:46:22Z",
+      "bot_or_source": "ci",
+      "kind": "ci_success",
+      "text": "Supabase keepalive passed on main"
+    },
+    {
+      "t": "2026-12-07T13:33:06Z",
+      "bot_or_source": "ci",
+      "kind": "ci_failure",
+      "text": "Layer reconciliation (no AI) failed on main"
+    },
     {
       "t": "2026-12-07T11:47:55Z",
       "bot_or_source": "ci",
@@ -288,66 +300,12 @@
       "bot_or_source": "github",
       "kind": "pr_opened",
       "text": "PR #230 opened"
-    },
-    {
-      "t": "2026-11-30T13:22:55Z",
-      "bot_or_source": "ci",
-      "kind": "ci_failure",
-      "text": "Layer reconciliation (no AI) failed on main"
-    },
-    {
-      "t": "2026-11-30T13:21:31Z",
-      "bot_or_source": "github",
-      "kind": "pr_merged",
-      "text": "PR #229 merged"
-    },
-    {
-      "t": "2026-11-30T13:08:47Z",
-      "bot_or_source": "github",
-      "kind": "pr_opened",
-      "text": "PR #229 opened"
-    },
-    {
-      "t": "2026-11-30T12:45:36Z",
-      "bot_or_source": "ci",
-      "kind": "ci_failure",
-      "text": "Layer reconciliation (no AI) failed on main"
-    },
-    {
-      "t": "2026-11-30T12:44:00Z",
-      "bot_or_source": "github",
-      "kind": "pr_merged",
-      "text": "PR #228 merged"
-    },
-    {
-      "t": "2026-11-30T12:26:59Z",
-      "bot_or_source": "github",
-      "kind": "pr_opened",
-      "text": "PR #228 opened"
-    },
-    {
-      "t": "2026-11-30T12:17:20Z",
-      "bot_or_source": "ci",
-      "kind": "ci_failure",
-      "text": "Layer reconciliation (no AI) failed on main"
-    },
-    {
-      "t": "2026-11-30T12:16:52Z",
-      "bot_or_source": "github",
-      "kind": "pr_merged",
-      "text": "PR #227 merged"
-    },
-    {
-      "t": "2026-11-30T12:12:22Z",
-      "bot_or_source": "github",
-      "kind": "pr_opened",
-      "text": "PR #227 opened"
     }
   ],
   "summary": {
     "waiting": 1,
     "in_progress": 1,
-    "finished": 14
+    "finished": 11
   },
   "error_count": 0
 }
