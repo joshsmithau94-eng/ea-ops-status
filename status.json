@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:40:29Z",
+  "generated_at": "2026-12-09T07:56:50Z",
   "prs": [
     {
       "number": 226,
@@ -210,18 +210,6 @@
       "bot_or_source": "github",
       "kind": "pr_opened",
       "text": "PR #236 opened"
-    },
-    {
-      "t": "2026-12-02T04:59:18Z",
-      "bot_or_source": "github",
-      "kind": "pr_opened",
-      "text": "PR #235 opened"
-    },
-    {
-      "t": "2026-12-02T00:30:47Z",
-      "bot_or_source": "ci",
-      "kind": "ci_success",
-      "text": "GPG data refresh monitor passed on main"
     }
   ],
   "summary": {
