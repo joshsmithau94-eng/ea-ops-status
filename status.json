@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T04:21:47Z",
+  "generated_at": "2026-12-11T21:06:15Z",
   "prs": [
     {
       "number": 226,
@@ -68,6 +68,12 @@
   ],
   "events": [
     {
+      "t": "2026-12-11T19:41:16Z",
+      "bot_or_source": "ci",
+      "kind": "ci_failure",
+      "text": "Layer reconciliation (no AI) failed on main"
+    },
+    {
       "t": "2026-12-10T18:18:23Z",
       "bot_or_source": "ci",
       "kind": "ci_success",
@@ -120,12 +126,6 @@
       "bot_or_source": "ci",
       "kind": "ci_success",
       "text": "Layer reconciliation (no AI) passed on main"
-    },
-    {
-      "t": "2026-12-04T04:23:00Z",
-      "bot_or_source": "ci",
-      "kind": "ci_failure",
-      "text": "Layer reconciliation (no AI) failed on main"
     }
   ],
   "summary": {
