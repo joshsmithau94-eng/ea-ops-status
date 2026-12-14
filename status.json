@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:36:59Z",
+  "generated_at": "2026-12-14T06:44:16Z",
   "prs": [
     {
       "number": 226,
@@ -68,6 +68,18 @@
   ],
   "events": [
     {
+      "t": "2026-12-13T17:58:25Z",
+      "bot_or_source": "ci",
+      "kind": "ci_success",
+      "text": "Supabase keepalive passed on main"
+    },
+    {
+      "t": "2026-12-13T17:49:46Z",
+      "bot_or_source": "ci",
+      "kind": "ci_failure",
+      "text": "Layer reconciliation (no AI) failed on main"
+    },
+    {
       "t": "2026-12-12T18:20:25Z",
       "bot_or_source": "ci",
       "kind": "ci_failure",
@@ -114,12 +126,6 @@
       "bot_or_source": "ci",
       "kind": "ci_success",
       "text": "Drift Detection passed on main"
-    },
-    {
-      "t": "2026-12-07T01:52:22Z",
-      "bot_or_source": "ci",
-      "kind": "ci_failure",
-      "text": "Knowledge weekly failed on main"
     }
   ],
   "summary": {
