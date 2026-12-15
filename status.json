@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:48:23Z",
+  "generated_at": "2026-12-15T22:14:00Z",
   "prs": [
     {
       "number": 226,
@@ -117,12 +117,6 @@
     },
     {
       "t": "2026-12-09T16:51:01Z",
-      "bot_or_source": "ci",
-      "kind": "ci_failure",
-      "text": "Layer reconciliation (no AI) failed on main"
-    },
-    {
-      "t": "2026-12-08T14:33:11Z",
       "bot_or_source": "ci",
       "kind": "ci_failure",
       "text": "Layer reconciliation (no AI) failed on main"
