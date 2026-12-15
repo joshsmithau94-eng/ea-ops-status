@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:44:16Z",
+  "generated_at": "2026-12-15T02:48:23Z",
   "prs": [
     {
       "number": 226,
@@ -68,6 +68,24 @@
   ],
   "events": [
     {
+      "t": "2026-12-14T19:22:44Z",
+      "bot_or_source": "ci",
+      "kind": "ci_failure",
+      "text": "Layer reconciliation (no AI) failed on main"
+    },
+    {
+      "t": "2026-12-14T17:42:55Z",
+      "bot_or_source": "ci",
+      "kind": "ci_success",
+      "text": "Drift Detection passed on main"
+    },
+    {
+      "t": "2026-12-14T08:59:15Z",
+      "bot_or_source": "ci",
+      "kind": "ci_failure",
+      "text": "Knowledge weekly failed on main"
+    },
+    {
       "t": "2026-12-13T17:58:25Z",
       "bot_or_source": "ci",
       "kind": "ci_success",
@@ -108,24 +126,6 @@
       "bot_or_source": "ci",
       "kind": "ci_failure",
       "text": "Layer reconciliation (no AI) failed on main"
-    },
-    {
-      "t": "2026-12-07T13:46:22Z",
-      "bot_or_source": "ci",
-      "kind": "ci_success",
-      "text": "Supabase keepalive passed on main"
-    },
-    {
-      "t": "2026-12-07T13:33:06Z",
-      "bot_or_source": "ci",
-      "kind": "ci_failure",
-      "text": "Layer reconciliation (no AI) failed on main"
-    },
-    {
-      "t": "2026-12-07T11:47:55Z",
-      "bot_or_source": "ci",
-      "kind": "ci_success",
-      "text": "Drift Detection passed on main"
     }
   ],
   "summary": {
