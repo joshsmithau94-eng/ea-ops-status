@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:18:54Z",
+  "generated_at": "2026-12-20T17:50:13Z",
   "prs": [
     {
       "number": 226,
@@ -138,12 +138,6 @@
       "bot_or_source": "ci",
       "kind": "ci_success",
       "text": "Supabase keepalive passed on main"
-    },
-    {
-      "t": "2026-12-13T17:49:46Z",
-      "bot_or_source": "ci",
-      "kind": "ci_failure",
-      "text": "Layer reconciliation (no AI) failed on main"
     }
   ],
   "summary": {
