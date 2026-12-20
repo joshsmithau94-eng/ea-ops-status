@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:50:13Z",
+  "generated_at": "2026-12-20T20:48:13Z",
   "prs": [
     {
       "number": 226,
@@ -132,12 +132,6 @@
       "bot_or_source": "ci",
       "kind": "ci_failure",
       "text": "Knowledge weekly failed on main"
-    },
-    {
-      "t": "2026-12-13T17:58:25Z",
-      "bot_or_source": "ci",
-      "kind": "ci_success",
-      "text": "Supabase keepalive passed on main"
     }
   ],
   "summary": {
