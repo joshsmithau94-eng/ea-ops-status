@@ -1,22 +1,28 @@
 {
-  "generated_at": "2026-12-22T16:13:33Z",
+  "generated_at": "2026-12-23T01:33:27Z",
   "prs": [
     {
-      "number": 226,
+      "number": 247,
+      "ci": "success",
+      "qa": "none",
+      "review_needed": false
+    },
+    {
+      "number": 246,
+      "ci": "success",
+      "qa": "none",
+      "review_needed": false
+    },
+    {
+      "number": 245,
+      "ci": "success",
+      "qa": "none",
+      "review_needed": false
+    },
+    {
+      "number": 244,
       "ci": "success",
       "qa": "qa-nits",
-      "review_needed": false
-    },
-    {
-      "number": 222,
-      "ci": "success",
-      "qa": "none",
-      "review_needed": false
-    },
-    {
-      "number": 219,
-      "ci": "success",
-      "qa": "none",
       "review_needed": false
     },
     {
@@ -67,6 +73,60 @@
     }
   ],
   "events": [
+    {
+      "t": "2026-12-23T01:29:29Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #247 opened"
+    },
+    {
+      "t": "2026-12-23T01:24:31Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #246 opened"
+    },
+    {
+      "t": "2026-12-23T01:16:13Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #245 opened"
+    },
+    {
+      "t": "2026-12-23T01:01:11Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #243 merged"
+    },
+    {
+      "t": "2026-12-23T00:56:41Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #242 merged"
+    },
+    {
+      "t": "2026-12-23T00:54:28Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #244 opened"
+    },
+    {
+      "t": "2026-12-23T00:53:17Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #243 opened"
+    },
+    {
+      "t": "2026-12-23T00:45:35Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #242 opened"
+    },
+    {
+      "t": "2026-12-23T00:43:17Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #226 merged"
+    },
     {
       "t": "2026-12-22T10:20:04Z",
       "bot_or_source": "ci",
@@ -132,18 +192,12 @@
       "bot_or_source": "ci",
       "kind": "ci_success",
       "text": "GPG data refresh monitor passed on main"
-    },
-    {
-      "t": "2026-12-15T23:12:56Z",
-      "bot_or_source": "ci",
-      "kind": "ci_failure",
-      "text": "Layer reconciliation (no AI) failed on main"
     }
   ],
   "summary": {
     "waiting": 1,
     "in_progress": 1,
-    "finished": 0
+    "finished": 3
   },
   "error_count": 0
 }
