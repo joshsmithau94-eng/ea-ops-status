@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T00:07:17Z",
+  "generated_at": "2026-12-25T12:41:10Z",
   "prs": [
     {
       "number": 202,
@@ -49,6 +49,18 @@
     }
   ],
   "events": [
+    {
+      "t": "2026-12-25T10:45:43Z",
+      "bot_or_source": "ci",
+      "kind": "ci_success",
+      "text": "Supabase keepalive passed on main"
+    },
+    {
+      "t": "2026-12-25T10:40:26Z",
+      "bot_or_source": "ci",
+      "kind": "ci_success",
+      "text": "Layer reconciliation (no AI) passed on main"
+    },
     {
       "t": "2026-12-24T22:34:41Z",
       "bot_or_source": "github",
@@ -249,12 +261,6 @@
     },
     {
       "t": "2026-12-19T09:18:56Z",
-      "bot_or_source": "ci",
-      "kind": "ci_failure",
-      "text": "Layer reconciliation (no AI) failed on main"
-    },
-    {
-      "t": "2026-12-18T09:42:18Z",
       "bot_or_source": "ci",
       "kind": "ci_failure",
       "text": "Layer reconciliation (no AI) failed on main"
