@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-26T15:56:16Z",
+  "generated_at": "2026-12-27T09:16:28Z",
   "prs": [
+    {
+      "number": 257,
+      "ci": "success",
+      "qa": "none",
+      "review_needed": false
+    },
+    {
+      "number": 256,
+      "ci": "success",
+      "qa": "none",
+      "review_needed": false
+    },
     {
       "number": 202,
       "ci": "success",
@@ -49,6 +61,42 @@
     }
   ],
   "events": [
+    {
+      "t": "2026-12-27T08:28:40Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #258 merged"
+    },
+    {
+      "t": "2026-12-27T08:23:20Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #258 opened"
+    },
+    {
+      "t": "2026-12-27T07:29:21Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #257 opened"
+    },
+    {
+      "t": "2026-12-27T07:29:01Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #256 opened"
+    },
+    {
+      "t": "2026-12-27T05:42:51Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #255 merged"
+    },
+    {
+      "t": "2026-12-27T04:59:52Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #255 opened"
+    },
     {
       "t": "2026-12-26T12:12:52Z",
       "bot_or_source": "github",
@@ -275,7 +323,7 @@
   "summary": {
     "waiting": 1,
     "in_progress": 1,
-    "finished": 14
+    "finished": 16
   },
   "error_count": 0
 }
