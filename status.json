@@ -1,20 +1,8 @@
 {
-  "generated_at": "2026-12-30T09:57:20Z",
+  "generated_at": "2026-12-30T17:26:07Z",
   "prs": [
     {
-      "number": 293,
-      "ci": "success",
-      "qa": "none",
-      "review_needed": false
-    },
-    {
       "number": 290,
-      "ci": "success",
-      "qa": "none",
-      "review_needed": false
-    },
-    {
-      "number": 288,
       "ci": "success",
       "qa": "none",
       "review_needed": false
@@ -85,6 +73,36 @@
     }
   ],
   "events": [
+    {
+      "t": "2026-12-30T13:12:44Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #297 merged"
+    },
+    {
+      "t": "2026-12-30T13:08:11Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #297 opened"
+    },
+    {
+      "t": "2026-12-30T13:08:02Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #296 merged"
+    },
+    {
+      "t": "2026-12-30T13:04:57Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #296 opened"
+    },
+    {
+      "t": "2026-12-30T10:51:34Z",
+      "bot_or_source": "ci",
+      "kind": "ci_success",
+      "text": "Layer reconciliation (no AI) passed on main"
+    },
     {
       "t": "2026-12-30T09:27:42Z",
       "bot_or_source": "github",
@@ -414,42 +432,12 @@
       "bot_or_source": "ci",
       "kind": "ci_failure",
       "text": "Layer reconciliation (no AI) failed on main"
-    },
-    {
-      "t": "2026-12-27T09:54:58Z",
-      "bot_or_source": "github",
-      "kind": "pr_opened",
-      "text": "PR #259 opened"
-    },
-    {
-      "t": "2026-12-27T08:28:40Z",
-      "bot_or_source": "github",
-      "kind": "pr_merged",
-      "text": "PR #258 merged"
-    },
-    {
-      "t": "2026-12-27T08:23:20Z",
-      "bot_or_source": "github",
-      "kind": "pr_opened",
-      "text": "PR #258 opened"
-    },
-    {
-      "t": "2026-12-27T07:29:21Z",
-      "bot_or_source": "github",
-      "kind": "pr_opened",
-      "text": "PR #257 opened"
-    },
-    {
-      "t": "2026-12-27T07:29:01Z",
-      "bot_or_source": "github",
-      "kind": "pr_opened",
-      "text": "PR #256 opened"
     }
   ],
   "summary": {
     "waiting": 1,
     "in_progress": 1,
-    "finished": 24
+    "finished": 25
   },
   "error_count": 0
 }
