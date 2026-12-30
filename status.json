@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:26:07Z",
+  "generated_at": "2026-12-30T22:51:26Z",
   "prs": [
     {
       "number": 290,
@@ -73,6 +73,12 @@
     }
   ],
   "events": [
+    {
+      "t": "2026-12-30T18:42:16Z",
+      "bot_or_source": "ci",
+      "kind": "ci_failure",
+      "text": "Official rent refresh failed on main"
+    },
     {
       "t": "2026-12-30T13:12:44Z",
       "bot_or_source": "github",
@@ -426,12 +432,6 @@
       "bot_or_source": "github",
       "kind": "pr_merged",
       "text": "PR #259 merged"
-    },
-    {
-      "t": "2026-12-27T10:22:56Z",
-      "bot_or_source": "ci",
-      "kind": "ci_failure",
-      "text": "Layer reconciliation (no AI) failed on main"
     }
   ],
   "summary": {
