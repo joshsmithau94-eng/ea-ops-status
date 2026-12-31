@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-12-30T22:51:26Z",
+  "generated_at": "2026-12-31T03:09:52Z",
   "prs": [
+    {
+      "number": 298,
+      "ci": "success",
+      "qa": "none",
+      "review_needed": false
+    },
     {
       "number": 290,
       "ci": "success",
@@ -73,6 +79,12 @@
     }
   ],
   "events": [
+    {
+      "t": "2026-12-30T23:11:19Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #298 opened"
+    },
     {
       "t": "2026-12-30T18:42:16Z",
       "bot_or_source": "ci",
@@ -426,18 +438,12 @@
       "bot_or_source": "github",
       "kind": "pr_opened",
       "text": "PR #261 opened"
-    },
-    {
-      "t": "2026-12-27T10:23:09Z",
-      "bot_or_source": "github",
-      "kind": "pr_merged",
-      "text": "PR #259 merged"
     }
   ],
   "summary": {
     "waiting": 1,
     "in_progress": 1,
-    "finished": 25
+    "finished": 24
   },
   "error_count": 0
 }
