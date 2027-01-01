@@ -1,18 +1,6 @@
 {
-  "generated_at": "2026-12-31T23:32:47Z",
+  "generated_at": "2027-01-01T12:10:15Z",
   "prs": [
-    {
-      "number": 320,
-      "ci": "failure",
-      "qa": "none",
-      "review_needed": false
-    },
-    {
-      "number": 319,
-      "ci": "success",
-      "qa": "none",
-      "review_needed": false
-    },
     {
       "number": 256,
       "ci": "success",
@@ -55,6 +43,192 @@
     }
   ],
   "events": [
+    {
+      "t": "2027-01-01T11:22:52Z",
+      "bot_or_source": "ci",
+      "kind": "ci_success",
+      "text": "Supabase keepalive passed on main"
+    },
+    {
+      "t": "2027-01-01T11:12:09Z",
+      "bot_or_source": "ci",
+      "kind": "ci_failure",
+      "text": "Layer reconciliation (no AI) failed on main"
+    },
+    {
+      "t": "2027-01-01T09:10:58Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #335 merged"
+    },
+    {
+      "t": "2027-01-01T09:06:16Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #336 merged"
+    },
+    {
+      "t": "2027-01-01T08:52:53Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #336 opened"
+    },
+    {
+      "t": "2027-01-01T08:47:19Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #335 opened"
+    },
+    {
+      "t": "2027-01-01T08:19:30Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #332 merged"
+    },
+    {
+      "t": "2027-01-01T08:15:32Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #334 merged"
+    },
+    {
+      "t": "2027-01-01T08:07:06Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #334 opened"
+    },
+    {
+      "t": "2027-01-01T07:59:58Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #331 merged"
+    },
+    {
+      "t": "2027-01-01T07:57:45Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #333 merged"
+    },
+    {
+      "t": "2027-01-01T07:20:37Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #333 opened"
+    },
+    {
+      "t": "2027-01-01T07:09:46Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #332 opened"
+    },
+    {
+      "t": "2027-01-01T07:00:47Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #331 opened"
+    },
+    {
+      "t": "2027-01-01T06:47:57Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #330 merged"
+    },
+    {
+      "t": "2027-01-01T06:47:40Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #329 merged"
+    },
+    {
+      "t": "2027-01-01T06:37:51Z",
+      "bot_or_source": "ci",
+      "kind": "ci_success",
+      "text": "Home panel figure check (no AI) passed on main"
+    },
+    {
+      "t": "2027-01-01T06:32:51Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #324 merged"
+    },
+    {
+      "t": "2027-01-01T06:27:18Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #327 merged"
+    },
+    {
+      "t": "2027-01-01T05:48:34Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #330 opened"
+    },
+    {
+      "t": "2027-01-01T05:45:02Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #329 opened"
+    },
+    {
+      "t": "2027-01-01T05:42:32Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #326 merged"
+    },
+    {
+      "t": "2027-01-01T05:42:14Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #328 merged"
+    },
+    {
+      "t": "2027-01-01T05:36:45Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #328 opened"
+    },
+    {
+      "t": "2027-01-01T05:36:33Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #327 opened"
+    },
+    {
+      "t": "2027-01-01T05:29:28Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #325 merged"
+    },
+    {
+      "t": "2027-01-01T05:20:37Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #326 opened"
+    },
+    {
+      "t": "2027-01-01T05:20:33Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #325 opened"
+    },
+    {
+      "t": "2027-01-01T05:17:06Z",
+      "bot_or_source": "github",
+      "kind": "pr_opened",
+      "text": "PR #324 opened"
+    },
+    {
+      "t": "2027-01-01T05:08:01Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #320 merged"
+    },
+    {
+      "t": "2027-01-01T05:03:03Z",
+      "bot_or_source": "github",
+      "kind": "pr_merged",
+      "text": "PR #319 merged"
+    },
     {
       "t": "2026-12-31T19:02:44Z",
       "bot_or_source": "ci",
@@ -228,192 +402,6 @@
       "bot_or_source": "github",
       "kind": "pr_opened",
       "text": "PR #309 opened"
-    },
-    {
-      "t": "2026-12-31T08:12:06Z",
-      "bot_or_source": "github",
-      "kind": "pr_opened",
-      "text": "PR #308 opened"
-    },
-    {
-      "t": "2026-12-31T08:06:13Z",
-      "bot_or_source": "github",
-      "kind": "pr_merged",
-      "text": "PR #304 merged"
-    },
-    {
-      "t": "2026-12-31T08:06:05Z",
-      "bot_or_source": "github",
-      "kind": "pr_merged",
-      "text": "PR #202 merged"
-    },
-    {
-      "t": "2026-12-31T08:05:57Z",
-      "bot_or_source": "github",
-      "kind": "pr_merged",
-      "text": "PR #121 merged"
-    },
-    {
-      "t": "2026-12-31T07:56:26Z",
-      "bot_or_source": "github",
-      "kind": "pr_opened",
-      "text": "PR #306 opened"
-    },
-    {
-      "t": "2026-12-31T07:41:43Z",
-      "bot_or_source": "github",
-      "kind": "pr_merged",
-      "text": "PR #305 merged"
-    },
-    {
-      "t": "2026-12-31T07:06:37Z",
-      "bot_or_source": "github",
-      "kind": "pr_opened",
-      "text": "PR #305 opened"
-    },
-    {
-      "t": "2026-12-31T07:01:11Z",
-      "bot_or_source": "github",
-      "kind": "pr_opened",
-      "text": "PR #304 opened"
-    },
-    {
-      "t": "2026-12-31T06:58:42Z",
-      "bot_or_source": "github",
-      "kind": "pr_merged",
-      "text": "PR #303 merged"
-    },
-    {
-      "t": "2026-12-31T06:58:30Z",
-      "bot_or_source": "github",
-      "kind": "pr_merged",
-      "text": "PR #302 merged"
-    },
-    {
-      "t": "2026-12-31T06:45:45Z",
-      "bot_or_source": "github",
-      "kind": "pr_opened",
-      "text": "PR #303 opened"
-    },
-    {
-      "t": "2026-12-31T06:43:57Z",
-      "bot_or_source": "github",
-      "kind": "pr_merged",
-      "text": "PR #290 merged"
-    },
-    {
-      "t": "2026-12-31T06:43:49Z",
-      "bot_or_source": "github",
-      "kind": "pr_merged",
-      "text": "PR #285 merged"
-    },
-    {
-      "t": "2026-12-31T06:40:41Z",
-      "bot_or_source": "github",
-      "kind": "pr_opened",
-      "text": "PR #302 opened"
-    },
-    {
-      "t": "2026-12-31T06:28:43Z",
-      "bot_or_source": "ci",
-      "kind": "ci_failure",
-      "text": "Official rent refresh failed on main"
-    },
-    {
-      "t": "2026-12-31T06:20:57Z",
-      "bot_or_source": "github",
-      "kind": "pr_merged",
-      "text": "PR #301 merged"
-    },
-    {
-      "t": "2026-12-31T06:07:37Z",
-      "bot_or_source": "github",
-      "kind": "pr_opened",
-      "text": "PR #301 opened"
-    },
-    {
-      "t": "2026-12-31T04:54:51Z",
-      "bot_or_source": "github",
-      "kind": "pr_opened",
-      "text": "PR #300 opened"
-    },
-    {
-      "t": "2026-12-31T04:37:17Z",
-      "bot_or_source": "github",
-      "kind": "pr_merged",
-      "text": "PR #299 merged"
-    },
-    {
-      "t": "2026-12-31T04:34:19Z",
-      "bot_or_source": "github",
-      "kind": "pr_opened",
-      "text": "PR #299 opened"
-    },
-    {
-      "t": "2026-12-30T23:11:19Z",
-      "bot_or_source": "github",
-      "kind": "pr_opened",
-      "text": "PR #298 opened"
-    },
-    {
-      "t": "2026-12-30T18:42:16Z",
-      "bot_or_source": "ci",
-      "kind": "ci_failure",
-      "text": "Official rent refresh failed on main"
-    },
-    {
-      "t": "2026-12-30T13:12:44Z",
-      "bot_or_source": "github",
-      "kind": "pr_merged",
-      "text": "PR #297 merged"
-    },
-    {
-      "t": "2026-12-30T13:08:11Z",
-      "bot_or_source": "github",
-      "kind": "pr_opened",
-      "text": "PR #297 opened"
-    },
-    {
-      "t": "2026-12-30T13:08:02Z",
-      "bot_or_source": "github",
-      "kind": "pr_merged",
-      "text": "PR #296 merged"
-    },
-    {
-      "t": "2026-12-30T13:04:57Z",
-      "bot_or_source": "github",
-      "kind": "pr_opened",
-      "text": "PR #296 opened"
-    },
-    {
-      "t": "2026-12-30T10:51:34Z",
-      "bot_or_source": "ci",
-      "kind": "ci_success",
-      "text": "Layer reconciliation (no AI) passed on main"
-    },
-    {
-      "t": "2026-12-30T09:27:42Z",
-      "bot_or_source": "github",
-      "kind": "pr_merged",
-      "text": "PR #295 merged"
-    },
-    {
-      "t": "2026-12-30T09:25:15Z",
-      "bot_or_source": "github",
-      "kind": "pr_opened",
-      "text": "PR #295 opened"
-    },
-    {
-      "t": "2026-12-30T06:50:32Z",
-      "bot_or_source": "github",
-      "kind": "pr_merged",
-      "text": "PR #271 merged"
-    },
-    {
-      "t": "2026-12-30T06:45:51Z",
-      "bot_or_source": "github",
-      "kind": "pr_merged",
-      "text": "PR #257 merged"
     }
   ],
   "summary": {
