@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:46:30Z",
+  "generated_at": "2027-01-02T07:26:27Z",
   "prs": [
     {
       "number": 256,
@@ -43,6 +43,12 @@
     }
   ],
   "events": [
+    {
+      "t": "2027-01-02T02:13:34Z",
+      "bot_or_source": "ci",
+      "kind": "ci_success",
+      "text": "Home panel figure check (no AI) passed on main"
+    },
     {
       "t": "2027-01-01T19:03:53Z",
       "bot_or_source": "ci",
@@ -396,12 +402,6 @@
       "bot_or_source": "github",
       "kind": "pr_opened",
       "text": "PR #311 opened"
-    },
-    {
-      "t": "2026-12-31T08:21:15Z",
-      "bot_or_source": "github",
-      "kind": "pr_opened",
-      "text": "PR #310 opened"
     }
   ],
   "summary": {
